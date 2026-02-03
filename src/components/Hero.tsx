@@ -6,7 +6,7 @@ import portraitImage from '@/assets/portrait.jpg';
 
 export const Hero = () => {
   const [isLoaded, setIsLoaded] = useState(false);
-  const name = "Rushi Yalamanchili";
+  const name = "Rushi";
 
   useEffect(() => {
     setIsLoaded(true);

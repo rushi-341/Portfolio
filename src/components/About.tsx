@@ -36,10 +36,7 @@ export const About = () => {
             </div>
 
             {/* Floating Badge */}
-            <div className="absolute -bottom-6 -right-6 glass-strong rounded-xl p-4 shadow-lg">
-              <p className="text-3xl font-bold text-foreground">3+</p>
-              <p className="text-sm text-muted-foreground">Years Learning</p>
-            </div>
+            
           </div>
 
           {/* Content Side */}

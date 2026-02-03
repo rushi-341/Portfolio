@@ -33,11 +33,7 @@ export const Footer = () => {
           </div>
 
           {/* Built With */}
-          <p className="flex items-center gap-2 text-sm text-muted-foreground">
-            Built with
-            <Heart className="w-4 h-4 text-destructive fill-destructive" />
-            & clean code
-          </p>
+          
         </div>
       </div>
     </footer>
